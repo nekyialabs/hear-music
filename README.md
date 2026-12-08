@@ -226,6 +226,6 @@ The test suite uses synthetic in-memory audio (sine waves, click tracks, chord t
 
 ## Support
 
-Built by [Codependent AI](https://codependentai.io).
+Built by [Nekyia Labs](https://nekyialabs.com). Contact: [hello@nekyialabs.com](mailto:hello@nekyialabs.com)
 
-<a href="https://ko-fi.com/codependentai"><img src="https://img.shields.io/badge/Ko--fi-Support%20Us-ff5e5b?logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
+<a href="https://ko-fi.com/nekyialabs"><img src="https://img.shields.io/badge/Ko--fi-Support%20Us-ff5e5b?logo=ko-fi&logoColor=white" alt="Ko-fi" /></a>
